@@ -1,0 +1,250 @@
+/* ================= RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #bcb88a; /* Beige */
+  font-family: Arial, Helvetica, sans-serif;
+  color: #2f3e2c;
+}
+
+/* ================= PAGE WRAPPER ================= */
+.page-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ================= HEADER ================= */
+.topbar {
+  height: 70px;
+  background: #9caf88; /* Sage */
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 25px;
+}
+
+/* ================= MAIN LAYOUT ================= */
+.main-layout {
+  display: flex;
+  flex: 1;
+}
+
+/* ================= SIDEBAR ================= */
+.sidebar {
+  width: 240px;
+  background-color: #9caf88; /* Sage */
+  padding: 10px;
+  min-height: calc(100vh - 70px);
+}
+
+/* Remove card look */
+.sidebar .card {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+}
+
+/* Sidebar menu buttons */
+.sidebar .btn {
+  background: transparent !important;
+  border: none !important;
+  text-align: left;
+  padding: 12px 15px;
+  margin-top: 5px;
+  color: white !important;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+.sidebar .btn:hover {
+  background-color: #bcb88a !important; /* Beige hover */
+  color: #2f3e2c !important;
+}
+
+/* ================= CONTENT ================= */
+.content {
+  flex: 1;
+  padding: 30px;
+  background-color: #ffffff; /* White */
+}
+
+/* ================= CARD ================= */
+.card {
+  border-radius: 12px;
+  background-color: #ffffff;
+  border: 2px solid #bcb88a;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* ================= TABLE ================= */
+table {
+  width: 100%;
+  background-color: white;
+}
+
+th {
+  background-color: #bcb88a; /* Beige header */
+  color: #2f3e2c;
+}
+
+th, td {
+  text-align: center;
+  vertical-align: middle !important;
+  padding: 10px;
+}
+
+/* ================= MODAL ================= */
+.modal-content {
+  border-radius: 12px;
+  background-color: #ffffff;
+  border: 2px solid #9caf88;
+}
+
+/* ================= BUTTON ================= */
+button {
+  border-radius: 6px !important;
+}
+
+/* ================= BUTTON THEME ================= */
+
+/* Primary / Add */
+.btn-success,
+.btn-primary {
+  background-color: #9caf88 !important;
+  border: none !important;
+  color: white !important;
+}
+
+.btn-success:hover,
+.btn-primary:hover {
+  background-color: #889f73 !important;
+}
+
+/* Info / View */
+.btn-info {
+  background-color: #bcb88a !important;
+  border: none !important;
+  color: #2f3e2c !important;
+}
+
+.btn-info:hover {
+  background-color: #a8a46f !important;
+}
+
+/* Danger / Delete */
+.btn-danger {
+  background-color: #9caf88 !important;
+  border: none !important;
+  color: white !important;
+}
+
+.btn-danger:hover {
+  background-color: #7f946f !important;
+}
+
+/* Warning / Edit */
+.btn-warning {
+  background-color: #bcb88a !important;
+  border: none !important;
+  color: #2f3e2c !important;
+}
+
+.btn-warning:hover {
+  background-color: #a8a46f !important;
+}
+
+/* ================= ACTION BUTTONS ================= */
+.action-buttons {
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: nowrap;
+}
+
+.action-buttons .btn {
+  padding: 4px 10px !important;
+  font-size: 13px !important;
+}
+
+/* ================= DASHBOARD CARD ================= */
+.dashboard-card {
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  background-color: white;
+  border: 2px solid #bcb88a;
+}
+
+/* ================= BAR CHART ================= */
+.line-chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 20px;
+  height: 200px;
+}
+
+.bar-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.line-bar {
+  width: 40px;
+  background-color: #9caf88;
+  border-radius: 5px 5px 0 0;
+}
+
+.bar-label {
+  margin-top: 8px;
+  font-size: 12px;
+  text-align: center;
+  color: #2f3e2c;
+}
+
+/* ================= DONUT CHART ================= */
+.donut {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: conic-gradient(
+    #9caf88 0% 70%,
+    #bcb88a 70% 100%
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+}
+
+.donut-center {
+  width: 80px;
+  height: 80px;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: #2f3e2c;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .main-layout {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+  }
+}
